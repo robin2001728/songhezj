@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>厨房助理 — 松鹤之家</title>
+<meta name="description" content="协助厨房团队备餐、出餐与清洁。如果您喜欢为长辈做饭，这份工作会让您每天都感到值得。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles/main.css">
+<link rel="stylesheet" href="../styles/home.css">
+</head>
+<body>
+<div class="today-strip" role="banner">
+  <div class="today-strip__inner">
+    <div class="today-strip__track">
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+    </div>
+  </div>
+  <div class="today-strip__a11y">
+    <button onclick="adjustFont(-1)">A</button>
+    <button onclick="adjustFont(1)">A+</button>
+  </div>
+</div>
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__brand">
+      <a href="../" class="nav__logo">松鹤之家</a>
+      <span class="nav__sub">苏州 · 吴中</span>
+    </div>
+    <nav class="nav__links">
+      <a href="../the-house.html">关于我们</a>
+      <a href="../care.html">照护服务</a>
+      <a href="../rooms.html">房间与费用</a>
+      <a href="../life-here.html">日常生活</a>
+      <a href="../families.html">家属专区</a>
+    </nav>
+    <div class="nav__right">
+      <a href="tel:051268888888" class="nav__phone">0512-6888-8888</a>
+      <a href="../visit.html" class="nav__cta">预约探访</a>
+    </div>
+    <button class="nav__toggle" onclick="toggleNav()" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav__mobile" id="nav-mobile">
+    <a href="../the-house.html">关于我们</a>
+    <a href="../care.html">照护服务</a>
+    <a href="../rooms.html">房间与费用</a>
+    <a href="../life-here.html">日常生活</a>
+    <a href="../families.html">家属专区</a>
+    <a href="../visit.html" class="nav__mobile-cta">预约探访 →</a>
+  </div>
+</header>
+<div style="max-width:1160px;margin:0 auto;padding:80px 24px 0;font-size:.82rem;color:var(--ink-muted);">
+  <a href="index.html" style="color:var(--ink-muted);text-decoration:none;">招聘</a>
+  <span style="margin:0 8px;">›</span>
+  <span>厨房助理</span>
+</div>
+<section style="max-width:1160px;margin:0 auto;padding:40px 24px 0;display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:start;">
+  <div>
+    <span style="display:inline-block;padding:4px 12px;border-radius:20px;font-size:.72rem;background:rgba(var(--gold-rgb),.12);color:var(--gold);margin-bottom:16px;">全职 · 日班</span>
+    <h1 class="reveal" style="font-family:var(--font-head);font-size:clamp(2rem,5vw,4rem);font-weight:300;line-height:1.1;margin-bottom:20px;">厨房助理</h1>
+    <p class="reveal" style="font-size:1.05rem;line-height:1.72;color:var(--ink-muted);">协助厨房团队备餐、出餐与清洁。如果您喜欢为长辈做饭，这份工作会让您每天都感到值得。</p>
+  </div>
+  <img src="../images/4ccAsxAI3Sa1FfKb1mcy3lmEJnk.webp" alt="厨房助理" style="width:100%;height:280px;object-fit:cover;border-radius:var(--radius-m);" loading="lazy">
+</section>
+<section style="max-width:1160px;margin:0 auto;padding:48px 24px 72px;">
+  <div class="reveal" style="margin-bottom:36px;">
+  <p class="sec-label">工作时间</p>
+  <p style="line-height:1.8;color:var(--ink-muted);margin-top:12px;">每周40小时，日班 6:30–15:00 与 10:00–18:30 轮替，含周末排班。</p>
+</div><div class="reveal" style="margin-bottom:36px;">
+  <p class="sec-label">主要职责</p>
+  <p style="line-height:1.8;color:var(--ink-muted);margin-top:12px;">食材准备、协助出餐、餐具清洁与消毒、厨房卫生维护、协助特殊饮食（软食、糖尿病餐）制作。</p>
+</div><div class="reveal" style="margin-bottom:36px;">
+  <p class="sec-label">我们提供</p>
+  <p style="line-height:1.8;color:var(--ink-muted);margin-top:12px;">带薪健康与食品安全培训、免费工作餐、五险一金、节日福利、厨师长一对一带教。</p>
+</div><div class="reveal" style="margin-bottom:36px;">
+  <p class="sec-label">要求</p>
+  <p style="line-height:1.8;color:var(--ink-muted);margin-top:12px;">持健康证（入职可协助办理），注重卫生细节，愿意学习。有餐饮经验者优先。</p>
+</div>
+  <div style="background:var(--green-1);border-radius:var(--radius-l);padding:40px;text-align:center;">
+    <p style="font-family:var(--font-head);font-size:1.5rem;font-weight:300;color:#fff;margin-bottom:12px;">对这份工作感兴趣？</p>
+    <p style="color:var(--green-3);margin-bottom:28px;">打电话给我们，或者发一封邮件聊聊。不需要正式简历也能开始对话。</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="tel:051268888888" class="btn-primary">📞 0512-6888-8888</a>
+      <a href="mailto:hr@songhezj.cn" class="btn-ghost btn-ghost--light">✉ hr@songhezj.cn</a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand-block">
+      <div class="footer__logo">松鹤之家</div>
+      <p>苏州市吴中区太湖大道 188 号<br>邮编 215104</p>
+      <p style="margin-top:12px;">📞 0512-6888-8888<br>✉ hello@songhezj.cn</p>
+    </div>
+    <div class="footer__links-block">
+      <div class="footer__col">
+        <p class="footer__col-head">照护服务</p>
+        <a href="../care/residential-care.html">生活照护</a>
+        <a href="../care/dementia-care.html">记忆照护</a>
+        <a href="../care/respite-stays.html">喘息服务</a>
+        <a href="../care/end-of-life-care.html">临终关怀</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">了解更多</p>
+        <a href="../the-house.html">关于我们</a>
+        <a href="../rooms.html">房间与费用</a>
+        <a href="../life-here.html">日常生活</a>
+        <a href="../team.html">我们的团队</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">家属资源</p>
+        <a href="../families.html">家属专区</a>
+        <a href="../paying-for-care.html">费用指南</a>
+        <a href="../visit.html">预约探访</a>
+        <a href="../contact.html">联系我们</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="cur-year"></span> 松鹤之家养老服务有限公司</span>
+    <a href="../privacy.html">隐私政策</a>
+  </div>
+</footer>
+<script>
+document.getElementById('cur-year').textContent = new Date().getFullYear();
+let fontSize = 16;
+function adjustFont(d){fontSize=Math.min(22,Math.max(13,fontSize+d));document.documentElement.style.fontSize=fontSize+'px';}
+function toggleNav(){document.getElementById('nav-mobile').classList.toggle('open');}
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('nav--scrolled',window.scrollY>40);
+});
+document.querySelectorAll('.reveal').forEach(el=>{
+  new IntersectionObserver(([e])=>{if(e.isIntersecting){el.classList.add('visible');}},{threshold:.08}).observe(el);
+});
+</script>
+</body>
+</html>

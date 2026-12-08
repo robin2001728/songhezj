@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>预约探访 — 松鹤之家</title>
+<meta name="description" content="来松鹤之家看看，吃顿午饭，不带任何压力。电话或邮件联系我们，安排导览。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+
+<!-- Ticker -->
+<div class="today-strip" role="banner">
+  <div class="today-strip__inner">
+    <div class="today-strip__track">
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+    </div>
+  </div>
+  <div class="today-strip__a11y">
+    <button onclick="adjustFont(-1)">A</button>
+    <button onclick="adjustFont(1)">A+</button>
+  </div>
+</div>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__brand">
+      <a href="/" class="nav__logo">松鹤之家</a>
+      <span class="nav__sub">苏州 · 吴中</span>
+    </div>
+    <nav class="nav__links">
+      <a href="the-house.html">关于我们</a>
+      <a href="care.html">照护服务</a>
+      <a href="rooms.html">房间与费用</a>
+      <a href="life-here.html">日常生活</a>
+      <a href="families.html">家属专区</a>
+    </nav>
+    <div class="nav__right">
+      <a href="tel:051268888888" class="nav__phone">0512-6888-8888</a>
+      <a href="visit.html" class="nav__cta" style="background:var(--ink);">预约探访</a>
+    </div>
+    <button class="nav__toggle" onclick="toggleNav()" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav__mobile" id="nav-mobile">
+    <a href="the-house.html">关于我们</a>
+    <a href="care.html">照护服务</a>
+    <a href="rooms.html">房间与费用</a>
+    <a href="life-here.html">日常生活</a>
+    <a href="families.html">家属专区</a>
+    <a href="visit.html" class="nav__mobile-cta">预约探访 →</a>
+  </div>
+</header>
+
+<!-- Hero：极简大字 -->
+<section class="visit-hero">
+  <div class="visit-hero__inner">
+    <p class="sec-label visit-hero__label reveal">预约探访</p>
+    <h1 class="visit-hero__title reveal">来喝杯茶，<br>看看这里。</h1>
+    <p class="visit-hero__desc reveal">选一天来，我们带您参观，介绍我们的团队，回答所有问题。探访大约一小时，不需要做任何决定。</p>
+  </div>
+</section>
+
+<!-- 全宽图片 -->
+<div class="visit-hero__img reveal">
+  <img src="images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp" alt="松鹤之家庭院" loading="lazy">
+</div>
+
+<!-- 联系方式三列 -->
+<section class="visit-contact">
+  <div class="visit-contact__grid">
+
+    <div class="visit-contact__item reveal" style="--delay:0ms">
+      <p class="visit-contact__label">致电我们</p>
+      <a href="tel:051268888888" class="visit-contact__main">0512-6888-8888</a>
+      <p class="visit-contact__detail">工作日 周一至周五，9:00 – 17:00。<br>电话始终有人接听。</p>
+    </div>
+
+    <div class="visit-contact__item reveal" style="--delay:120ms">
+      <p class="visit-contact__label">找到我们</p>
+      <p class="visit-contact__main visit-contact__main--text">苏州市吴中区<br>太湖大道 188 号</p>
+      <a href="https://maps.google.com/?q=苏州市吴中区太湖大道188号" target="_blank" class="visit-contact__detail visit-contact__detail--link">查看地图 →</a>
+    </div>
+
+    <div class="visit-contact__item reveal" style="--delay:240ms">
+      <p class="visit-contact__label">发邮件</p>
+      <a href="mailto:hello@songhezj.cn" class="visit-contact__main">hello@songhezj.cn</a>
+      <p class="visit-contact__detail">我们通常在工作日一个工作日内回复。</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- 本周活动推荐横幅 -->
+<section class="visit-banner reveal">
+  <a href="life-here.html" class="visit-banner__inner">
+    <div class="visit-banner__left">
+      <div class="visit-banner__imgs">
+        <img src="images/ASS0f9faubsC6n60KwbsnpPTOpM.webp" alt="" loading="lazy">
+        <img src="images/hhhXe1NzBNTjFWBBtULbhf6CMTs.webp" alt="" loading="lazy">
+        <img src="images/gOyWdsAbTPIPRJzla51ett61Jzs.webp" alt="" loading="lazy">
+      </div>
+    </div>
+    <div class="visit-banner__text">
+      书法、园艺、音乐与周日午宴：查看本周在松鹤的活动
+    </div>
+    <span class="visit-banner__arrow">→</span>
+  </a>
+</section>
+
+<!-- 交通指引 -->
+<section style="padding:80px 0;background:var(--surface);">
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="reveal">
+        <p class="sec-label">交通指引</p>
+        <h2 class="sec-title" style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:24px;">如何到达松鹤之家</h2>
+        <div class="directions-list">
+          <div class="directions-item">
+            <span class="directions-item__icon">🚗</span>
+            <div>
+              <div class="directions-item__title">自驾</div>
+              <div class="directions-item__desc">导航至「苏州市吴中区太湖大道188号」，院内有访客停车位，免费停放。</div>
+            </div>
+          </div>
+          <div class="directions-item">
+            <span class="directions-item__icon">🚌</span>
+            <div>
+              <div class="directions-item__title">公交</div>
+              <div class="directions-item__desc">乘 65 路、太湖专线至「太湖大道松鹤站」，步行约 3 分钟。</div>
+            </div>
+          </div>
+          <div class="directions-item">
+            <span class="directions-item__icon">🚇</span>
+            <div>
+              <div class="directions-item__title">地铁</div>
+              <div class="directions-item__desc">4 号线「太湖新城站」C 出口，打车约 8 分钟，步行约 20 分钟。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="visit-info-box">
+          <p class="visit-info-box__label">探访须知</p>
+          <ul class="visit-info-box__list">
+            <li>探访全天开放，无需预约费用</li>
+            <li>建议提前致电告知到访时间</li>
+            <li>欢迎带孩子一同前来</li>
+            <li>欢迎带小型宠物前来（提前告知）</li>
+            <li>22:00 后探视请提前和护理员沟通</li>
+          </ul>
+          <a href="tel:051268888888" class="btn-solid" style="background:var(--green-1);color:#fff;display:inline-flex;margin-top:24px;text-decoration:none;">
+            📞 现在致电预约
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 品牌大字 -->
+<div class="brand-closer">
+  <div class="brand-closer__bg" style="background-image:url('images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp')"></div>
+  <div class="brand-closer__word" id="brand-word">松鹤之家</div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand-block">
+      <div class="footer__logo">松鹤之家</div>
+      <p>苏州市吴中区太湖大道 188 号<br>邮编 215104</p>
+      <p style="margin-top:12px;">📞 0512-6888-8888<br>✉ hello@songhezj.cn</p>
+    </div>
+    <div class="footer__links-block">
+      <div class="footer__col">
+        <p class="footer__col-head">照护服务</p>
+        <a href="care/daily-care.html">日常照护</a>
+        <a href="care/dementia-care.html">记忆照护</a>
+        <a href="care/respite.html">喘息服务</a>
+        <a href="care/end-of-life.html">临终关怀</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">了解更多</p>
+        <a href="the-house.html">关于我们</a>
+        <a href="rooms.html">房间与费用</a>
+        <a href="life-here.html">日常生活</a>
+        <a href="team.html">我们的团队</a>
+        <a href="stories.html">院内故事</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">家属资源</p>
+        <a href="families.html">家属专区</a>
+        <a href="paying-for-care.html">费用指南</a>
+        <a href="visit.html">预约探访</a>
+        <a href="careers.html">加入我们</a>
+        <a href="contact.html">联系我们</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="cur-year"></span> 松鹤之家养老服务有限公司 · 苏ICP备XXXXXXXX号</span>
+    <a href="privacy.html">隐私政策</a>
+  </div>
+</footer>
+
+<style>
+/* visit Hero */
+.visit-hero {
+  min-height: 52vh;
+  display: flex; align-items: flex-end;
+  padding: 80px 0 0;
+  background: var(--bg);
+}
+.visit-hero__inner {
+  max-width: 1160px; margin: 0 auto; padding: 0 24px 56px;
+}
+.visit-hero__label { margin-bottom: 16px; }
+.visit-hero__title {
+  font-family: var(--font-head);
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  font-weight: 300; line-height: 1.08;
+  color: var(--ink); letter-spacing: -.02em;
+  margin-bottom: 24px;
+}
+.visit-hero__desc {
+  font-size: 1.05rem; color: var(--ink-3);
+  line-height: 1.72; max-width: 46ch;
+}
+.visit-hero__img { width: 100%; overflow: hidden; }
+.visit-hero__img img { width: 100%; aspect-ratio: 16/6; object-fit: cover; display: block; }
+
+/* 联系三列 */
+.visit-contact {
+  background: var(--bg);
+  padding: 72px 0 80px;
+  border-bottom: 1px solid var(--line);
+}
+.visit-contact__grid {
+  max-width: 1160px; margin: 0 auto; padding: 0 24px;
+  display: grid; grid-template-columns: repeat(3,1fr);
+  border-top: 1px solid var(--line);
+}
+.visit-contact__item {
+  padding: 40px 32px 40px 0;
+  border-right: 1px solid var(--line);
+  transition-delay: var(--delay, 0ms);
+}
+.visit-contact__item:last-child { border-right: none; padding-right: 0; padding-left: 32px; }
+.visit-contact__item:first-child { padding-left: 0; }
+.visit-contact__label {
+  font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--ink-3); margin-bottom: 14px;
+}
+.visit-contact__main {
+  display: block;
+  font-family: var(--font-head);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 300; color: var(--ink);
+  text-decoration: none; line-height: 1.2;
+  margin-bottom: 14px;
+  transition: color .2s;
+}
+.visit-contact__main:hover { color: var(--green-1); }
+.visit-contact__main--text { cursor: default; }
+.visit-contact__main--text:hover { color: var(--ink); }
+.visit-contact__detail { font-size: .85rem; color: var(--ink-3); line-height: 1.65; }
+.visit-contact__detail--link {
+  color: var(--green-1); text-decoration: none; font-weight: 500;
+  display: inline-flex; align-items: center; gap: 4px;
+  transition: gap .2s;
+}
+.visit-contact__detail--link:hover { gap: 8px; }
+@media(max-width:680px){
+  .visit-contact__grid { grid-template-columns: 1fr; }
+  .visit-contact__item { border-right: none; border-bottom: 1px solid var(--line); padding: 28px 0; }
+  .visit-contact__item:last-child { border-bottom: none; padding-left: 0; }
+  .visit-contact__item:first-child { padding-left: 0; }
+}
+
+/* 活动横幅 */
+.visit-banner { background: var(--surface); }
+.visit-banner__inner {
+  max-width: 1160px; margin: 0 auto; padding: 28px 24px;
+  display: flex; align-items: center; gap: 24px;
+  text-decoration: none; color: var(--ink);
+  transition: background .2s;
+}
+.visit-banner__inner:hover { background: var(--line); }
+.visit-banner__imgs {
+  display: flex; gap: 6px; flex-shrink: 0;
+}
+.visit-banner__imgs img {
+  width: 56px; height: 56px; border-radius: var(--radius-s);
+  object-fit: cover;
+}
+.visit-banner__text {
+  font-size: .92rem; color: var(--ink); flex: 1;
+}
+.visit-banner__arrow { color: var(--ink-3); font-size: 1.1rem; flex-shrink: 0; transition: transform .2s; }
+.visit-banner__inner:hover .visit-banner__arrow { transform: translateX(4px); }
+
+/* 交通指引 */
+.directions-list { display: flex; flex-direction: column; gap: 20px; }
+.directions-item { display: flex; gap: 16px; align-items: flex-start; }
+.directions-item__icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+.directions-item__title { font-size: .92rem; font-weight: 500; margin-bottom: 4px; }
+.directions-item__desc { font-size: .85rem; color: var(--ink-3); line-height: 1.65; }
+
+/* 探访须知 */
+.visit-info-box {
+  background: var(--bg); border: 1px solid var(--line);
+  border-radius: var(--radius-l); padding: 32px;
+}
+.visit-info-box__label {
+  font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 20px;
+}
+.visit-info-box__list {
+  list-style: none; display: flex; flex-direction: column; gap: 12px;
+}
+.visit-info-box__list li {
+  font-size: .88rem; color: var(--ink); display: flex; align-items: flex-start; gap: 10px; line-height: 1.6;
+}
+.visit-info-box__list li::before { content: '✓'; color: var(--green-1); font-weight: 600; flex-shrink: 0; }
+</style>
+
+<script>
+document.getElementById('cur-year').textContent = new Date().getFullYear();
+let fontSize = 16;
+function adjustFont(d) { fontSize = Math.min(22,Math.max(13,fontSize+d)); document.documentElement.style.fontSize=fontSize+'px'; }
+function toggleNav() { document.getElementById('nav-mobile').classList.toggle('open'); }
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('nav--scrolled', window.scrollY > 40);
+});
+
+// 品牌大字视差
+const brandWord = document.getElementById('brand-word');
+function updateParallax() {
+  if (!brandWord) return;
+  const rect = brandWord.closest('.brand-closer').getBoundingClientRect();
+  const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
+  brandWord.style.transform = `translateX(${(progress - 0.5) * -80}px)`;
+}
+window.addEventListener('scroll', updateParallax, { passive: true });
+updateParallax();
+
+// 滚动淡入（含 stagger delay）
+const revealEls = document.querySelectorAll('.reveal');
+if (window.location.protocol === 'file:') {
+  revealEls.forEach(el => el.classList.add('visible'));
+} else {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const delay = parseInt(getComputedStyle(e.target).getPropertyValue('--delay')) || 0;
+        setTimeout(() => e.target.classList.add('visible'), delay);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  revealEls.forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>

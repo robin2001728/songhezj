@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>松鹤之家 — 专业养老护理机构</title>
+<meta name="description" content="松鹤之家，专注为老人提供温暖、专业的居家式养老护理服务。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+
+<!-- 今日动态条（ticker 跑马灯）-->
+<div class="today-strip" role="banner" aria-label="今日活动">
+  <div class="today-strip__inner">
+    <div class="today-strip__track" id="ticker-track">
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+    </div>
+  </div>
+  <div class="today-strip__a11y">
+    <button onclick="adjustFont(-1)" aria-label="缩小字号">A</button>
+    <button onclick="adjustFont(1)" aria-label="放大字号">A+</button>
+  </div>
+</div>
+
+<!-- 导航 -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__brand">
+      <a href="/" class="nav__logo">松鹤之家</a>
+      <span class="nav__sub">苏州 · 吴中</span>
+    </div>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="the-house.html">关于我们</a>
+      <a href="care.html">照护服务</a>
+      <a href="rooms.html">房间与费用</a>
+      <a href="life-here.html">日常生活</a>
+      <a href="families.html">家属专区</a>
+    </nav>
+    <div class="nav__right">
+      <a href="tel:051268888888" class="nav__phone">0512-6888-8888</a>
+      <a href="visit.html" class="nav__cta">预约探访</a>
+    </div>
+    <button class="nav__toggle" onclick="toggleNav()" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__mobile" id="nav-mobile">
+    <a href="the-house.html">关于我们</a>
+    <a href="care.html">照护服务</a>
+    <a href="rooms.html">房间与费用</a>
+    <a href="life-here.html">日常生活</a>
+    <a href="families.html">家属专区</a>
+    <a href="visit.html" class="nav__mobile-cta">预约探访 →</a>
+  </div>
+</header>
+
+<!-- Hero：全出血照片 + 叠加文字 + 今日卡片 -->
+<section class="hero" id="hero">
+  <div class="hero__bg" id="hero-bg"
+    style="background-image:url('images/ASS0f9faubsC6n60KwbsnpPTOpM.webp')"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <div class="hero__text">
+      <p class="hero__eyebrow" id="hero-eyebrow">午后的松鹤 · 下午茶在花厅</p>
+      <h1 class="hero__title" id="hero-title">
+        家的感觉。<br>专业的照护。
+      </h1>
+      <p class="hero__desc">
+        三十二间精装套房，坐落苏州吴中湖景园区。<br>
+        提供全程照护，同一屋檐，始终如家。
+      </p>
+      <div class="hero__btns">
+        <a href="visit.html" class="btn-solid">预约探访</a>
+        <a href="rooms.html" class="btn-ghost">查看房间与费用</a>
+      </div>
+      <div class="hero__time-dial">
+        <button class="dial__item" data-time="morning" onclick="setTime('morning');stopAutoplay()">早晨</button>
+        <button class="dial__item active" data-time="afternoon" onclick="setTime('afternoon');stopAutoplay()">下午</button>
+        <button class="dial__item" data-time="evening" onclick="setTime('evening');stopAutoplay()">傍晚</button>
+      </div>
+    </div>
+    <div class="hero__today-card">
+      <div class="today-card__label">今日松鹤</div>
+      <div class="today-card__now">
+        <span class="now__big">现在</span>
+        <span class="now__until">至 15:30</span>
+      </div>
+      <div class="today-card__activity">下午茶</div>
+      <div class="today-card__location">花厅</div>
+      <div class="today-card__divider"></div>
+      <div class="today-card__schedule">
+        <div class="schedule-row">
+          <span class="schedule-row__label">今日晚餐</span>
+          <span class="schedule-row__val">红烧鱼 · 时蔬豆腐汤</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-row__time">19:00</span>
+          <span class="schedule-row__val">电影放映 · 活动室</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-row__time">明日上午</span>
+          <span class="schedule-row__val">理发师上门 · 美发室</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 关于板块：标题左 + 描述右 + 全出血图 -->
+<section class="split-section reveal">
+  <div class="split-section__header">
+    <div class="split-section__left">
+      <p class="sec-label">关于我们</p>
+      <h2 class="sec-title">一座老宅，<br>一直是家。</h2>
+    </div>
+    <div class="split-section__right">
+      <p>建于 2003 年，松鹤之家由同一个家族经营至今。我们保留了青砖庭院、花格窗和围墙花园。二十二年间，始终如一。</p>
+      <a href="the-house.html" class="text-link">了解我们的故事 →</a>
+    </div>
+  </div>
+  <div class="full-bleed-img">
+    <img src="images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp" alt="松鹤之家庭院全景" loading="lazy">
+  </div>
+</section>
+
+<!-- 照护服务板块 -->
+<section class="split-section reveal" style="background:var(--surface);">
+  <div class="split-section__header">
+    <div class="split-section__left">
+      <p class="sec-label">照护服务</p>
+      <h2 class="sec-title">四种照护，<br>同一屋檐。</h2>
+    </div>
+    <div class="split-section__right">
+      <p>无论需求如何变化，老人都不需要搬离。我们在同一个院子里提供从自理到完全护理的完整服务。</p>
+      <a href="care.html" class="text-link">查看全部照护服务 →</a>
+    </div>
+  </div>
+  <div class="care-cards">
+    <a href="care/daily-care.html" class="care-card-v2 reveal">
+      <div class="care-card-v2__img">
+        <img src="images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp" alt="日常生活照护" loading="lazy">
+      </div>
+      <p class="care-card-v2__fee">月 ¥9,800 起</p>
+      <h3 class="care-card-v2__title">日常生活照护</h3>
+      <p class="care-card-v2__desc">协助起居、餐饮与户外活动，保留长者自主节奏与尊严。</p>
+    </a>
+    <a href="care/dementia-care.html" class="care-card-v2 reveal">
+      <div class="care-card-v2__img">
+        <img src="images/Dl5iunUR9DmLftGL1fnGERb2vw.webp" alt="记忆照护" loading="lazy">
+      </div>
+      <p class="care-card-v2__fee">月 ¥10,800 起</p>
+      <h3 class="care-card-v2__title">记忆照护</h3>
+      <p class="care-card-v2__desc">专属单元，熟悉的面孔与可安全漫步的花园。</p>
+    </a>
+    <a href="care/respite.html" class="care-card-v2 reveal">
+      <div class="care-card-v2__img">
+        <img src="images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp" alt="喘息服务" loading="lazy">
+      </div>
+      <p class="care-card-v2__fee">月 ¥9,200 起</p>
+      <h3 class="care-card-v2__title">喘息服务</h3>
+      <p class="care-card-v2__desc">两周至三个月短期托管，让在家照顾的家人得以休息。</p>
+    </a>
+    <a href="care/end-of-life.html" class="care-card-v2 reveal">
+      <div class="care-card-v2__img">
+        <img src="images/gOyWdsAbTPIPRJzla51ett61Jzs.webp" alt="临终关怀" loading="lazy">
+      </div>
+      <p class="care-card-v2__fee">请与我们详谈</p>
+      <h3 class="care-card-v2__title">临终关怀</h3>
+      <p class="care-card-v2__desc">安宁、温暖，家人就在身旁，在感觉像家的地方道别。</p>
+    </a>
+  </div>
+</section>
+
+<!-- 数字统计行 -->
+<section class="stats-bar">
+  <div class="stats-bar__inner">
+    <div class="stat-item">
+      <span class="stat-item__num count-up" data-target="2003" data-duration="2000">0</span>
+      <span class="stat-item__label">年开院，同一家族经营至今</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-item__num count-up" data-target="32" data-duration="1200">0</span>
+      <span class="stat-item__label">间精装套房，全部独立卫浴</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-item__num count-up" data-target="48" data-duration="1400">0</span>
+      <span class="stat-item__label">名专职护理员工</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-item__num count-up" data-target="9.4" data-decimals="1" data-duration="1600">0</span>
+      <span class="stat-item__label">家属满意度评分（满分 10）</span>
+    </div>
+  </div>
+</section>
+
+<!-- 公共空间巡游：视差大数字 -->
+<section class="tour-section">
+  <div class="tour-section__header reveal">
+    <p class="sec-label">我们的空间</p>
+    <h2 class="sec-title" style="max-width:18ch;">三处共享空间，随时可用</h2>
+  </div>
+
+  <div class="tour-item">
+    <div class="tour-item__left">
+      <div class="tour-item__num parallax-num">01</div>
+      <p class="tour-item__label">花厅</p>
+      <h3 class="tour-item__title">壁炉、钢琴与大屏幕</h3>
+      <p class="tour-item__desc">每周二有音乐课，周五晚有电影放映。全年生火，是最受欢迎的聚集地。</p>
+    </div>
+    <div class="tour-item__right">
+      <img src="images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp" alt="花厅" loading="lazy">
+    </div>
+  </div>
+
+  <div class="tour-item">
+    <div class="tour-item__left">
+      <div class="tour-item__num parallax-num">02</div>
+      <p class="tour-item__label">图书室</p>
+      <h3 class="tour-item__title">报纸、藏书与安静的角落</h3>
+      <p class="tour-item__desc">每周一上午有读报社，图书室全天开放，不需要预约，拿了就走。</p>
+    </div>
+    <div class="tour-item__right">
+      <img src="images/Dl5iunUR9DmLftGL1fnGERb2vw.webp" alt="图书室" loading="lazy">
+    </div>
+  </div>
+
+  <div class="tour-item dark-tour">
+    <div class="tour-item__left">
+      <div class="tour-item__num parallax-num" style="opacity:.06;color:#fff;">03</div>
+      <p class="tour-item__label" style="color:var(--gold);">围墙花园</p>
+      <h3 class="tour-item__title" style="color:#fff;">可以迷路，但不会迷路</h3>
+      <p class="tour-item__desc" style="color:var(--green-3);">有升高菜床供园艺社使用，有遮荫座椅，全年开放。设计专为记忆照护的老人可安全漫步。</p>
+    </div>
+    <div class="tour-item__right">
+      <img src="images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp" alt="围墙花园" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- 本周活动图片横条 -->
+<section style="padding:64px 0 0;background:var(--bg);">
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px 24px;">
+    <p class="sec-label">本周活动</p>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;">
+      <h2 class="sec-title" style="font-size:clamp(1.4rem,2.5vw,2rem);">书法、园艺、音乐与周日午宴</h2>
+      <a href="life-here.html" class="text-link" style="white-space:nowrap;">查看本周全程 →</a>
+    </div>
+  </div>
+  <div class="photo-strip" id="photo-strip">
+    <div class="photo-strip__inner">
+      <div class="photo-strip__item"><img src="images/ASS0f9faubsC6n60KwbsnpPTOpM.webp" alt="书法课" loading="lazy"></div>
+      <div class="photo-strip__item"><img src="images/hhhXe1NzBNTjFWBBtULbhf6CMTs.webp" alt="园艺活动" loading="lazy"></div>
+      <div class="photo-strip__item"><img src="images/gOyWdsAbTPIPRJzla51ett61Jzs.webp" alt="音乐课" loading="lazy"></div>
+      <div class="photo-strip__item"><img src="images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp" alt="花园漫步" loading="lazy"></div>
+      <div class="photo-strip__item"><img src="images/Dl5iunUR9DmLftGL1fnGERb2vw.webp" alt="下午茶" loading="lazy"></div>
+      <div class="photo-strip__item"><img src="images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp" alt="周日午宴" loading="lazy"></div>
+      <div class="photo-strip__item"><img src="images/nC3JbOJHca8FAnI8xzEf2AvcgWg.webp" alt="手工课" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<section class="split-section reveal">
+  <div class="split-section__header">
+    <div class="split-section__left">
+      <p class="sec-label">房间与费用</p>
+      <h2 class="sec-title">每间套房<br>独立卫浴，<br>费用透明。</h2>
+    </div>
+    <div class="split-section__right">
+      <p>三十二间套房分布于主楼与花园翼楼，每周费用覆盖页面上列出的全部服务，没有隐藏收费。</p>
+      <a href="rooms.html" class="text-link">查看全部房间 →</a>
+    </div>
+  </div>
+  <div class="rooms-strip">
+    <a href="rooms/garden-room.html" class="room-strip-card reveal">
+      <div class="room-strip-card__img" style="position:relative;">
+        <img src="images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp" alt="花园套房" loading="lazy">
+        <span class="room-badge room-badge--now" style="position:absolute;top:12px;left:12px;">现在可入住</span>
+      </div>
+      <div class="room-strip-card__info">
+        <span class="room-strip-card__name">花园套房</span>
+        <span class="room-strip-card__fee">月 <strong>¥9,800</strong> 起</span>
+      </div>
+    </a>
+    <a href="rooms/lake-room.html" class="room-strip-card reveal">
+      <div class="room-strip-card__img" style="position:relative;">
+        <img src="images/gOyWdsAbTPIPRJzla51ett61Jzs.webp" alt="湖景套房" loading="lazy">
+        <span class="room-badge room-badge--soon" style="position:absolute;top:12px;left:12px;">即将空出</span>
+      </div>
+      <div class="room-strip-card__info">
+        <span class="room-strip-card__name">湖景套房</span>
+        <span class="room-strip-card__fee">月 <strong>¥12,600</strong> 起</span>
+      </div>
+    </a>
+    <a href="rooms/courtyard-room.html" class="room-strip-card reveal">
+      <div class="room-strip-card__img" style="position:relative;">
+        <img src="images/hhhXe1NzBNTjFWBBtULbhf6CMTs.webp" alt="庭院套房" loading="lazy">
+        <span class="room-badge room-badge--wait" style="position:absolute;top:12px;left:12px;">候补名单</span>
+      </div>
+      <div class="room-strip-card__info">
+        <span class="room-strip-card__name">庭院套房</span>
+        <span class="room-strip-card__fee">月 <strong>¥8,400</strong> 起</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- 评级 + 评价 -->
+<section class="split-section reveal" style="background:var(--surface);">
+  <div class="split-section__header">
+    <div class="split-section__left">
+      <p class="sec-label">民政评级</p>
+      <h2 class="sec-title">优秀</h2>
+      <p style="font-size:.88rem;color:var(--ink-3);margin-top:8px;">2024 年度评估</p>
+    </div>
+    <div class="split-section__right">
+      <p>评估报告认定：护理质量、安全管理、环境设施、家属满意度四项均达优秀标准。</p>
+    </div>
+  </div>
+  <div class="reviews-row">
+    <blockquote class="review reveal">
+      <p>「母亲入住一年，每次探望都能看到她面色红润、心情愉快。护理团队非常用心，不只照顾身体，也照顾心情。」</p>
+      <footer>张女士，女儿</footer>
+    </blockquote>
+    <blockquote class="review reveal">
+      <p>「父亲有轻度认知障碍。这里的记忆照护单元让他有安全感，工作人员每天都会和他聊聊天。」</p>
+      <footer>李先生，儿子</footer>
+    </blockquote>
+    <blockquote class="review reveal">
+      <p>「花园很美，餐食也好。最重要的是这里像个真正的家，不像医院。每次来探望，老人家都不让我走。」</p>
+      <footer>王女士，女儿</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- 家属常见问题 FAQ 手风琴 -->
+<section style="padding:80px 0 0;background:var(--surface);">
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px 48px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;">
+      <div>
+        <p class="sec-label">家属常见问题</p>
+        <h2 class="sec-title">您想了解的，<br>我们如实作答。</h2>
+      </div>
+      <div>
+        <p style="font-size:.95rem;color:var(--ink-3);line-height:1.75;">选择养老机构是一个重要决定。以下是家属最常问到的问题，我们尽量简明、诚实地回答。</p>
+      </div>
+    </div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-item__btn" onclick="toggleFaq(this)">老人不愿意搬来怎么办？<span class="faq-item__icon">+</span></button>
+      <div class="faq-item__body"><p>这是最常见的顾虑。我们建议先安排一次轻松的探访，让老人自己来看看、吃顿饭，不带任何压力。很多时候，亲身感受比家属的说明更有说服力。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-item__btn" onclick="toggleFaq(this)">可以带自己的家具吗？<span class="faq-item__icon">+</span></button>
+      <div class="faq-item__body"><p>当然可以。我们鼓励带一把常用的椅子、照片、床品和有家的味道的小物件。房间是老人自己的，布置成让他们舒适的样子是我们的出发点。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-item__btn" onclick="toggleFaq(this)">探视时间有限制吗？<span class="faq-item__icon">+</span></button>
+      <div class="faq-item__body"><p>没有固定的探视时间限制，全天开放。我们只希望在老人休息时段（22:00后）提前和护理员打个招呼。孙子外孙女随时欢迎来，花园里有专门的儿童活动区。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-item__btn" onclick="toggleFaq(this)">周费包含哪些内容？<span class="faq-item__icon">+</span></button>
+      <div class="faq-item__body"><p>包括房间、三餐（含点心下午茶）、洗衣、全部活动、外出乘车和日常护理。理发、足疗和订阅报纸按成本另计，不会有隐藏费用。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-item__btn" onclick="toggleFaq(this)">老人的需求增加后还能留下来吗？<span class="faq-item__icon">+</span></button>
+      <div class="faq-item__body"><p>这正是我们提供四种照护类型的原因。从日常自理到记忆照护、临终关怀，老人不需要因为需求变化而搬离，熟悉的面孔和环境会一直在。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-item__btn" onclick="toggleFaq(this)">有护士24小时在场吗？<span class="faq-item__icon">+</span></button>
+      <div class="faq-item__body"><p>夜间有三名护理员和一名值班护士全程在场。白天有更完整的护理团队，每位老人有专属的责任护理员。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 超大品牌字收尾 -->
+<div class="brand-closer">
+  <div class="brand-closer__bg" style="background-image:url('images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp')"></div>
+  <div class="brand-closer__word" id="brand-word">松鹤之家</div>
+</div>
+
+<!-- CTA 预约 -->
+<section class="cta-section reveal">
+  <div class="cta-section__inner">
+    <div>
+      <p class="sec-label" style="color:var(--green-3);">来看看</p>
+      <h2 class="sec-title" style="color:#fff;">随时欢迎<br>前来探访</h2>
+    </div>
+    <div class="cta-section__right">
+      <p>探访无需预约费用。我们安排专人导览，回答所有问题，帮助您和家人做出最合适的选择。</p>
+      <div class="cta-section__btns">
+        <a href="visit.html" class="btn-solid btn-solid--light">预约探访时间</a>
+        <a href="tel:051268888888" class="btn-ghost btn-ghost--light">📞 立即致电</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand-block">
+      <div class="footer__logo">松鹤之家</div>
+      <p>苏州市吴中区太湖大道 188 号<br>邮编 215104</p>
+      <p style="margin-top:12px;">📞 0512-6888-8888<br>✉ hello@songhezj.cn</p>
+    </div>
+    <div class="footer__links-block">
+      <div class="footer__col">
+        <p class="footer__col-head">照护服务</p>
+        <a href="care/daily-care.html">日常照护</a>
+        <a href="care/dementia-care.html">记忆照护</a>
+        <a href="care/respite.html">喘息服务</a>
+        <a href="care/end-of-life.html">临终关怀</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">了解更多</p>
+        <a href="the-house.html">关于我们</a>
+        <a href="rooms.html">房间与费用</a>
+        <a href="life-here.html">日常生活</a>
+        <a href="team.html">我们的团队</a>
+        <a href="stories.html">院内故事</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">家属资源</p>
+        <a href="families.html">家属专区</a>
+        <a href="paying-for-care.html">费用指南</a>
+        <a href="visit.html">预约探访</a>
+        <a href="careers.html">加入我们</a>
+        <a href="contact.html">联系我们</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="cur-year"></span> 松鹤之家养老服务有限公司 · 苏ICP备XXXXXXXX号</span>
+    <a href="privacy.html">隐私政策</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById('cur-year').textContent = new Date().getFullYear();
+
+// FAQ 手风琴
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+// 数字计数动画（进入视口时触发）
+function animateCount(el) {
+  const target = parseFloat(el.dataset.target);
+  const duration = parseInt(el.dataset.duration) || 1500;
+  const decimals = parseInt(el.dataset.decimals) || 0;
+  const start = performance.now();
+  // 2003 这种大数字从 1980 开始，更有感觉
+  const from = target > 1000 ? target - 30 : 0;
+  function step(now) {
+    const elapsed = now - start;
+    const progress = Math.min(elapsed / duration, 1);
+    // ease out cubic
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const current = from + (target - from) * eased;
+    el.textContent = decimals > 0 ? current.toFixed(decimals) : Math.floor(current);
+    if (progress < 1) requestAnimationFrame(step);
+    else el.textContent = decimals > 0 ? target.toFixed(decimals) : target;
+  }
+  requestAnimationFrame(step);
+}
+
+// 用 IntersectionObserver 监听统计行进入视口
+const countEls = document.querySelectorAll('.count-up');
+const countObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting && !e.target.dataset.done) {
+      e.target.dataset.done = '1';
+      animateCount(e.target);
+      countObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+countEls.forEach(el => {
+  // file:// 下直接触发
+  if (window.location.protocol === 'file:') animateCount(el);
+  else countObserver.observe(el);
+});
+const parallaxNums = document.querySelectorAll('.parallax-num');
+function updateParallax() {
+  parallaxNums.forEach(el => {
+    const parent = el.closest('.tour-item');
+    if (!parent) return;
+    const rect = parent.getBoundingClientRect();
+    const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
+    el.style.transform = `translateY(${(progress - 0.5) * 120}px)`;
+  });
+  const brandWord = document.getElementById('brand-word');
+  if (brandWord) {
+    const rect = brandWord.closest('.brand-closer').getBoundingClientRect();
+    const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
+    brandWord.style.transform = `translateX(${(progress - 0.5) * -80}px)`;
+  }
+}
+window.addEventListener('scroll', updateParallax, { passive: true });
+updateParallax();
+
+// 横向拖拽图片条
+const strip = document.getElementById('photo-strip');
+if (strip) {
+  let isDown = false, startX, scrollLeft;
+  strip.addEventListener('mousedown', e => { isDown = true; startX = e.pageX - strip.offsetLeft; scrollLeft = strip.scrollLeft; });
+  strip.addEventListener('mouseleave', () => { isDown = false; });
+  strip.addEventListener('mouseup', () => { isDown = false; });
+  strip.addEventListener('mousemove', e => {
+    if (!isDown) return; e.preventDefault();
+    strip.scrollLeft = scrollLeft - (e.pageX - strip.offsetLeft - startX) * 1.5;
+  });
+  let touchStartX, touchScrollLeft;
+  strip.addEventListener('touchstart', e => { touchStartX = e.touches[0].pageX; touchScrollLeft = strip.scrollLeft; }, { passive: true });
+  strip.addEventListener('touchmove', e => { strip.scrollLeft = touchScrollLeft + (touchStartX - e.touches[0].pageX); }, { passive: true });
+}
+
+// 深色巡游板块
+document.querySelectorAll('.dark-tour').forEach(el => { el.style.background = 'var(--green-2)'; });
+
+// 时段感 Hero
+const TIMES = {
+  morning: {
+    eyebrow: '清晨的松鹤 · 早餐随时开始',
+    title: '清晨好，<br>松鹤之家。',
+    img: 'images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp'
+  },
+  afternoon: {
+    eyebrow: '午后的松鹤 · 下午茶在花厅',
+    title: '家的感觉。<br>专业的照护。',
+    img: 'images/ASS0f9faubsC6n60KwbsnpPTOpM.webp'
+  },
+  evening: {
+    eyebrow: '傍晚的松鹤 · 灯已亮起',
+    title: '始终有人<br>陪伴左右。',
+    img: 'images/Dl5iunUR9DmLftGL1fnGERb2vw.webp'
+  }
+};
+
+function setTime(t) {
+  const d = TIMES[t];
+  document.getElementById('hero-eyebrow').textContent = d.eyebrow;
+  document.getElementById('hero-title').innerHTML = d.title;
+  document.getElementById('hero-bg').style.backgroundImage = "url('" + d.img + "')";
+  document.querySelectorAll('.dial__item').forEach(b => b.classList.toggle('active', b.dataset.time === t));
+}
+
+// 自动按时段初始化
+const h = new Date().getHours();
+setTime(h < 11 ? 'morning' : h < 18 ? 'afternoon' : 'evening');
+
+// 自动轮播：每5秒切换一次
+const timeOrder = ['morning', 'afternoon', 'evening'];
+let currentTimeIdx = timeOrder.indexOf(h < 11 ? 'morning' : h < 18 ? 'afternoon' : 'evening');
+let autoplayTimer = setInterval(() => {
+  currentTimeIdx = (currentTimeIdx + 1) % timeOrder.length;
+  setTime(timeOrder[currentTimeIdx]);
+}, 5000);
+
+function stopAutoplay() {
+  clearInterval(autoplayTimer);
+  autoplayTimer = null;
+}
+
+// 导航
+function toggleNav() {
+  document.getElementById('nav-mobile').classList.toggle('open');
+}
+
+// 滚动淡入
+const revealEls = document.querySelectorAll('.reveal');
+// file:// 协议下 IntersectionObserver 有时不触发，直接全部显示
+if (window.location.protocol === 'file:') {
+  revealEls.forEach(el => el.classList.add('visible'));
+} else {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  revealEls.forEach(el => io.observe(el));
+}
+
+// 导航滚动缩小
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('nav--scrolled', window.scrollY > 40);
+});
+
+// 字号调节
+let fontSize = 16;
+function adjustFont(delta) {
+  fontSize = Math.min(22, Math.max(13, fontSize + delta));
+  document.documentElement.style.fontSize = fontSize + 'px';
+}
+</script>
+</body>
+</html>

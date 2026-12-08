@@ -1,0 +1,292 @@
+/* 松鹤之家 — 设计 token（源自 Almshouse 模板提取） */
+:root {
+  --bg: #f5f0e8;          /* 暖米白底 */
+  --surface: #ede6da;     /* 卡片面 */
+  --ink: #1e1b18;         /* 深炭文字 */
+  --ink-2: #3d3833;
+  --ink-3: #5e5750;       /* 弱化文字 */
+  --line: #d8cfc2;        /* 边线 */
+  --green-1: #46524a;     /* 森林绿主色 */
+  --green-2: #2f3d33;
+  --green-3: #c9d1bf;     /* 浅绿 */
+  --gold: #c9a24a;        /* 金色高亮 */
+  --terra: #985641;       /* 陶土红点缀 */
+  --radius-l: 14px;
+  --radius-m: 10px;
+  --radius-s: 6px;
+  --shadow: 0 1px 2px rgba(30,27,24,.06), 0 8px 24px rgba(30,27,24,.07);
+  --font-head: "Noto Serif SC", "Songti SC", serif;
+  --font-body: "Inter", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+/* ── Typography ── */
+h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; font-weight: 500; }
+h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); }
+h3 { font-size: clamp(1.2rem, 2vw, 1.6rem); }
+p  { max-width: 65ch; }
+
+/* ── Layout helpers ── */
+.container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.section    { padding: 80px 0; }
+.section--lg { padding: 120px 0; }
+
+/* ── Today strip ── */
+.today-strip {
+  background: var(--green-1);
+  color: var(--green-3);
+  font-size: .85rem;
+  letter-spacing: .04em;
+  padding: 10px 24px;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.today-strip strong { color: #fff; }
+
+/* ── Nav ── */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(245,240,232,.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.nav__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px; max-width: 1160px; margin: 0 auto; padding: 0 24px;
+}
+.nav__logo {
+  font-family: var(--font-head);
+  font-size: 1.25rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+.nav__links { display: flex; gap: 32px; }
+.nav__links a {
+  font-size: .9rem; color: var(--ink-3);
+  transition: color .2s;
+}
+.nav__links a:hover { color: var(--ink); }
+.nav__cta {
+  background: var(--green-1); color: #fff;
+  padding: 10px 20px; border-radius: var(--radius-s);
+  font-size: .88rem; font-weight: 500;
+  transition: background .2s;
+}
+.nav__cta:hover { background: var(--green-2); }
+.nav__phone { font-size: .88rem; color: var(--ink-3); }
+.nav__menu-toggle { display: none; background: none; border: none; cursor: pointer; }
+
+/* ── Hero ── */
+.hero {
+  min-height: 92vh;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 80px 24px 60px;
+  position: relative; overflow: hidden;
+  background: var(--surface);
+}
+.hero__bg {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(30,27,24,.18) 0%, rgba(30,27,24,.55) 100%),
+    url('images/hero.jpg') center/cover no-repeat;
+  transition: opacity 1s ease;
+}
+.hero__content {
+  position: relative; z-index: 1;
+  max-width: 1160px; margin: 0 auto; width: 100%;
+  color: #fff;
+}
+.hero__eyebrow {
+  font-size: .85rem; letter-spacing: .12em; text-transform: uppercase;
+  color: rgba(255,255,255,.7); margin-bottom: 20px;
+  display: flex; align-items: center; gap: 10px;
+}
+.hero__eyebrow::before {
+  content: ''; display: inline-block; width: 28px; height: 1px;
+  background: rgba(255,255,255,.5);
+}
+.hero__title { font-size: clamp(2.8rem, 6vw, 5.2rem); margin-bottom: 20px; }
+.hero__subtitle {
+  font-size: 1.1rem; color: rgba(255,255,255,.8);
+  max-width: 52ch; margin-bottom: 40px;
+}
+.hero__actions { display: flex; gap: 16px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 28px; border-radius: var(--radius-s);
+  font-size: .95rem; font-weight: 500; cursor: pointer;
+  border: none; transition: background .2s, color .2s, transform .15s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn--primary { background: #fff; color: var(--ink); }
+.btn--primary:hover { background: var(--surface); }
+.btn--outline { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.5); }
+.btn--outline:hover { border-color: #fff; background: rgba(255,255,255,.1); }
+
+/* ── 页面 Hero（模板核心排版：大标题左 + 副文本右）── */
+.page-hero {
+  padding: 72px 0 0;
+  background: var(--bg);
+}
+.page-hero__inner {
+  max-width: 1160px; margin: 0 auto; padding: 0 24px 56px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: end;
+}
+.page-hero__label {
+  grid-column: 1 / -1;
+  font-size: .75rem; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 8px;
+}
+.page-hero__title {
+  font-size: clamp(2.8rem, 5.5vw, 5rem);
+  line-height: 1.08;
+  font-weight: 400;
+  letter-spacing: -.01em;
+}
+.page-hero__desc {
+  font-size: 1rem; line-height: 1.72; color: var(--ink-3);
+  max-width: 36ch;
+  align-self: end;
+  padding-bottom: 6px;
+}
+.page-hero__image {
+  width: 100%; aspect-ratio: 16/7; object-fit: cover;
+  display: block;
+}
+.page-hero__image-placeholder {
+  width: 100%; aspect-ratio: 16/7;
+  background: var(--surface);
+  display: flex; align-items: center; justify-content: center;
+  font-size: .9rem; color: var(--ink-3);
+}
+@media (max-width: 768px) {
+  .page-hero__inner { grid-template-columns: 1fr; gap: 24px; }
+  .page-hero__label { margin-bottom: 4px; }
+}
+
+/* ── 照护类型卡片 ── */
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.care-card {
+  background: var(--surface);
+  border-radius: var(--radius-l);
+  padding: 36px 28px;
+  display: flex; flex-direction: column; gap: 12px;
+  border: 1px solid var(--line);
+  transition: box-shadow .25s, transform .25s;
+}
+.care-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.care-card__icon {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--green-3); display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+}
+.care-card__title { font-size: 1.1rem; font-weight: 600; }
+.care-card__desc { font-size: .9rem; color: var(--ink-3); line-height: 1.65; }
+.care-card__link {
+  margin-top: auto; font-size: .85rem; color: var(--green-1);
+  display: flex; align-items: center; gap: 4px; font-weight: 500;
+}
+
+/* ── 房间卡片 ── */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.room-card { border-radius: var(--radius-l); overflow: hidden; background: var(--surface); border: 1px solid var(--line); }
+.room-card__img { width: 100%; aspect-ratio: 4/3; object-fit: cover; background: var(--line); display: flex; align-items: center; justify-content: center; color: var(--ink-3); font-size: .85rem; }
+.room-card__body { padding: 20px 24px; }
+.room-card__name { font-weight: 600; margin-bottom: 4px; }
+.room-card__fee { font-size: .88rem; color: var(--ink-3); }
+.room-card__fee strong { color: var(--gold); }
+
+/* ── 统计条 ── */
+.stats-row {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1px; background: var(--line);
+  border: 1px solid var(--line); border-radius: var(--radius-l); overflow: hidden;
+}
+.stat { background: var(--surface); padding: 32px 28px; }
+.stat__num { font-family: var(--font-head); font-size: 2.4rem; color: var(--green-1); line-height: 1; }
+.stat__label { font-size: .85rem; color: var(--ink-3); margin-top: 6px; }
+
+/* ── 评价 ── */
+.reviews-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;
+}
+.review-card {
+  background: var(--surface); border-radius: var(--radius-l);
+  padding: 28px; border: 1px solid var(--line);
+}
+.review-card__stars { color: var(--gold); font-size: 1.1rem; letter-spacing: 2px; margin-bottom: 14px; }
+.review-card__text { font-size: .92rem; line-height: 1.72; color: var(--ink-2); margin-bottom: 18px; }
+.review-card__author { font-size: .82rem; color: var(--ink-3); font-weight: 500; }
+
+/* ── 页脚 ── */
+.footer {
+  background: var(--green-2); color: var(--green-3);
+  padding: 64px 0 32px;
+}
+.footer__grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px;
+  margin-bottom: 48px;
+}
+.footer__brand { font-family: var(--font-head); font-size: 1.3rem; color: #fff; margin-bottom: 12px; }
+.footer__tagline { font-size: .88rem; line-height: 1.65; }
+.footer__heading { font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(201,209,191,.6); margin-bottom: 16px; }
+.footer__links { display: flex; flex-direction: column; gap: 10px; }
+.footer__links a { font-size: .88rem; color: var(--green-3); transition: color .2s; }
+.footer__links a:hover { color: #fff; }
+.footer__bottom { border-top: 1px solid rgba(201,209,191,.2); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.footer__copy { font-size: .8rem; color: rgba(201,209,191,.5); }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .nav__links { display: none; }
+  .nav__menu-toggle { display: block; }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .hero { min-height: 80vh; }
+  .section { padding: 56px 0; }
+}
+@media (max-width: 480px) {
+  .footer__grid { grid-template-columns: 1fr; }
+  .stats-row { grid-template-columns: 1fr 1fr; }
+}
+
+/* ── Focus / a11y ── */
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+/* ── 分隔标题 ── */
+.section-label {
+  font-size: .78rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--ink-3); margin-bottom: 12px;
+  display: flex; align-items: center; gap: 10px;
+}
+.section-label::before { content: ''; width: 24px; height: 1px; background: var(--line); }
+.section-title { margin-bottom: 48px; }
+.section-title p { margin-top: 14px; color: var(--ink-3); font-size: 1.05rem; }
+

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>关于我们 — 松鹤之家</title>
+<meta name="description" content="松鹤之家建于 2003 年，青砖庭院，围墙花园，同一家族经营至今。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/main.css">
+<link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+
+<!-- Ticker -->
+<div class="today-strip" role="banner">
+  <div class="today-strip__inner">
+    <div class="today-strip__track">
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+    </div>
+  </div>
+  <div class="today-strip__a11y">
+    <button onclick="adjustFont(-1)">A</button>
+    <button onclick="adjustFont(1)">A+</button>
+  </div>
+</div>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__brand">
+      <a href="/" class="nav__logo">松鹤之家</a>
+      <span class="nav__sub">苏州 · 吴中</span>
+    </div>
+    <nav class="nav__links">
+      <a href="the-house.html" style="color:var(--ink);font-weight:500;">关于我们</a>
+      <a href="care.html">照护服务</a>
+      <a href="rooms.html">房间与费用</a>
+      <a href="life-here.html">日常生活</a>
+      <a href="families.html">家属专区</a>
+    </nav>
+    <div class="nav__right">
+      <a href="tel:051268888888" class="nav__phone">0512-6888-8888</a>
+      <a href="visit.html" class="nav__cta">预约探访</a>
+    </div>
+    <button class="nav__toggle" onclick="toggleNav()" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav__mobile" id="nav-mobile">
+    <a href="the-house.html">关于我们</a>
+    <a href="care.html">照护服务</a>
+    <a href="rooms.html">房间与费用</a>
+    <a href="life-here.html">日常生活</a>
+    <a href="families.html">家属专区</a>
+    <a href="visit.html" class="nav__mobile-cta">预约探访 →</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="page-hero">
+  <div class="page-hero__inner">
+    <p class="page-hero__label">关于我们</p>
+    <h1 class="page-hero__title reveal">一座老宅，<br>始终是家。</h1>
+    <p class="page-hero__desc reveal">建于 2003 年，松鹤之家由同一个家族经营至今。青砖庭院，花格窗，围墙花园。二十二年间，始终如一。</p>
+  </div>
+  <img class="page-hero__image reveal" src="images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp" alt="松鹤之家全景">
+</section>
+
+<!-- Nº 01 建院历史 -->
+<section style="padding:80px 0;background:var(--bg);">
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="reveal">
+        <p class="sec-label">Nº 01 — 自 2003 年</p>
+        <h2 class="sec-title" style="margin-bottom:24px;">二十年，<br>一直有人住在这里。</h2>
+      </div>
+      <div class="reveal">
+        <p style="font-size:.95rem;color:var(--ink-3);line-height:1.78;margin-bottom:16px;">2003 年，王建国和家人买下这处苏州吴中的老宅，加建了花园翼楼，装了电梯，以十二位老人的规模开院。</p>
+        <p style="font-size:.95rem;color:var(--ink-3);line-height:1.78;margin-bottom:16px;">如今有三十二间套房，每间独立卫浴。花厅、图书室和餐厅还是老宅原有的样子。老人们使用整座房子，不只是走廊。</p>
+        <p style="font-size:.95rem;color:var(--ink-3);line-height:1.78;">女儿李慧现在管理松鹤之家，大多数团队成员已陪伴多年。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 家族信件板块 -->
+<section style="background:var(--surface);padding:80px 0;">
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+      <div class="reveal">
+        <img src="images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp" alt="创始人" style="width:100%;border-radius:var(--radius-l);aspect-ratio:4/3;object-fit:cover;" loading="lazy">
+      </div>
+      <div class="reveal">
+        <p class="sec-label">家族的信 · 自 2003 年</p>
+        <h2 class="sec-title" style="font-size:clamp(1.6rem,3vw,2.6rem);margin-bottom:24px;">二十年了，<br>这里仍然像我们自己的家。</h2>
+        <p style="font-size:.92rem;color:var(--ink-3);line-height:1.78;margin-bottom:16px;">2003 年买下这座老宅时，只有十二间房，屋顶漏水，花园多年没人打理。我们想要一个让人可以继续做自己的地方。</p>
+        <p style="font-size:.92rem;color:var(--ink-3);line-height:1.78;margin-bottom:24px;">女儿现在管理松鹤之家，团队里大多数人陪伴了很多年。如果您来喝茶，大概能在花园里碰到我们其中一个。我们期待那一天。</p>
+        <p style="font-size:.88rem;font-weight:500;color:var(--ink);">王建国，创始人</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Nº 02 公共空间巡游：视差大数字 -->
+<section class="tour-section">
+  <div class="tour-section__header reveal">
+    <p class="sec-label">Nº 02 — 参观房子</p>
+    <h2 class="sec-title">所有人共享的空间</h2>
+    <p style="margin-top:12px;color:var(--ink-3);font-size:.92rem;">老人随时可以使用每一间，不需要预约。</p>
+  </div>
+
+  <div class="tour-item">
+    <div class="tour-item__left">
+      <div class="tour-item__num parallax-num">01</div>
+      <p class="tour-item__label">花厅</p>
+      <h3 class="tour-item__title">壁炉、钢琴与大屏幕</h3>
+      <p class="tour-item__desc">每周二有音乐课，周一有电影之夜，周日有音乐会。全年生火，是最受欢迎的聚集地。</p>
+    </div>
+    <div class="tour-item__right">
+      <img src="images/hhhXe1NzBNTjFWBBtULbhf6CMTs.webp" alt="花厅" loading="lazy">
+    </div>
+  </div>
+
+  <div class="tour-item">
+    <div class="tour-item__left">
+      <div class="tour-item__num parallax-num">02</div>
+      <p class="tour-item__label">图书室</p>
+      <h3 class="tour-item__title">报纸、藏书与安静的角落</h3>
+      <p class="tour-item__desc">每天早晨有报纸，大字号藏书，拼图桌，还有窗边那把安静的椅子。</p>
+    </div>
+    <div class="tour-item__right">
+      <img src="images/Dl5iunUR9DmLftGL1fnGERb2vw.webp" alt="图书室" loading="lazy">
+    </div>
+  </div>
+
+  <div class="tour-item dark-tour">
+    <div class="tour-item__left">
+      <div class="tour-item__num parallax-num" style="opacity:.06;color:#fff;">03</div>
+      <p class="tour-item__label" style="color:var(--gold);">围墙花园</p>
+      <h3 class="tour-item__title" style="color:#fff;">可以迷路，但不会迷路</h3>
+      <p class="tour-item__desc" style="color:var(--green-3);">平整砖路，扶手设在需要的地方，每三十步有一条长凳。花园翼楼有独立的安全环形步道，记忆照护的老人可以自由散步。</p>
+    </div>
+    <div class="tour-item__right">
+      <img src="images/eG1cjEIyJZya6C0mbkHmEG9txnI.webp" alt="围墙花园" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Nº 04 实用设施 -->
+<section style="padding:80px 0;background:var(--surface);">
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px;">
+    <div class="split-section__header" style="margin-bottom:48px;">
+      <div class="reveal">
+        <p class="sec-label">Nº 04 — 实用设施</p>
+        <h2 class="sec-title">为方便出行而建</h2>
+      </div>
+    </div>
+    <div class="facilities-grid">
+      <div class="facility-item reveal"><span class="facility-item__icon">🛗</span><div><div class="facility-item__title">电梯直达每层</div><div class="facility-item__desc">花园翼楼全程平坦，轮椅可通过每扇门。</div></div></div>
+      <div class="facility-item reveal"><span class="facility-item__icon">🔔</span><div><div class="facility-item__title">每间房有呼叫铃</div><div class="facility-item__desc">夜间有静音感应垫，适合有跌倒风险的老人。</div></div></div>
+      <div class="facility-item reveal"><span class="facility-item__icon">💇</span><div><div class="facility-item__title">美发室</div><div class="facility-item__desc">理发师每周二、五上门，按成本收费。</div></div></div>
+      <div class="facility-item reveal"><span class="facility-item__icon">🛏️</span><div><div class="facility-item__title">家属客房</div><div class="facility-item__desc">远道而来或希望在最后时刻陪伴的家属可以留宿。</div></div></div>
+      <div class="facility-item reveal"><span class="facility-item__icon">📶</span><div><div class="facility-item__title">全院 Wi-Fi</div><div class="facility-item__desc">配备平板，方便与海外家人视频通话。</div></div></div>
+      <div class="facility-item reveal"><span class="facility-item__icon">🚌</span><div><div class="facility-item__title">小巴外出</div><div class="facility-item__desc">每周四去苏州老街、太湖风景区等地，定期出行。</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section reveal">
+  <div class="cta-section__inner">
+    <div>
+      <p class="sec-label" style="color:var(--green-3);">亲自来看看</p>
+      <h2 class="sec-title" style="color:#fff;">随时欢迎<br>前来探访</h2>
+    </div>
+    <div class="cta-section__right">
+      <p>来看看，我们带您参观，介绍我们的团队，回答所有问题。</p>
+      <div class="cta-section__btns">
+        <a href="visit.html" class="btn-solid btn-solid--light">预约探访时间</a>
+        <a href="rooms.html" class="btn-ghost btn-ghost--light">查看房间与费用</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand-block">
+      <div class="footer__logo">松鹤之家</div>
+      <p>苏州市吴中区太湖大道 188 号<br>邮编 215104</p>
+      <p style="margin-top:12px;">📞 0512-6888-8888<br>✉ hello@songhezj.cn</p>
+    </div>
+    <div class="footer__links-block">
+      <div class="footer__col">
+        <p class="footer__col-head">照护服务</p>
+        <a href="care/daily-care.html">日常照护</a>
+        <a href="care/dementia-care.html">记忆照护</a>
+        <a href="care/respite.html">喘息服务</a>
+        <a href="care/end-of-life.html">临终关怀</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">了解更多</p>
+        <a href="the-house.html" style="color:#fff;">关于我们</a>
+        <a href="rooms.html">房间与费用</a>
+        <a href="life-here.html">日常生活</a>
+        <a href="team.html">我们的团队</a>
+        <a href="stories.html">院内故事</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">家属资源</p>
+        <a href="families.html">家属专区</a>
+        <a href="paying-for-care.html">费用指南</a>
+        <a href="visit.html">预约探访</a>
+        <a href="careers.html">加入我们</a>
+        <a href="contact.html">联系我们</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="cur-year"></span> 松鹤之家养老服务有限公司 · 苏ICP备XXXXXXXX号</span>
+    <a href="privacy.html">隐私政策</a>
+  </div>
+</footer>
+
+<style>
+.facilities-grid {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 28px;
+}
+.facility-item {
+  display: flex; gap: 16px; align-items: flex-start;
+}
+.facility-item__icon { font-size: 1.4rem; flex-shrink: 0; }
+.facility-item__title { font-size: .95rem; font-weight: 500; margin-bottom: 6px; }
+.facility-item__desc { font-size: .85rem; color: var(--ink-3); line-height: 1.65; }
+@media(max-width:768px){ .facilities-grid { grid-template-columns: 1fr 1fr; } }
+@media(max-width:480px){ .facilities-grid { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+document.getElementById('cur-year').textContent = new Date().getFullYear();
+let fontSize = 16;
+function adjustFont(d) { fontSize = Math.min(22,Math.max(13,fontSize+d)); document.documentElement.style.fontSize=fontSize+'px'; }
+function toggleNav() { document.getElementById('nav-mobile').classList.toggle('open'); }
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('nav--scrolled', window.scrollY > 40);
+});
+
+const parallaxNums = document.querySelectorAll('.parallax-num');
+function updateParallax() {
+  parallaxNums.forEach(el => {
+    const parent = el.closest('.tour-item');
+    if (!parent) return;
+    const rect = parent.getBoundingClientRect();
+    const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
+    el.style.transform = `translateY(${(progress - 0.5) * 120}px)`;
+  });
+}
+window.addEventListener('scroll', updateParallax, { passive: true });
+updateParallax();
+document.querySelectorAll('.dark-tour').forEach(el => { el.style.background = 'var(--green-2)'; });
+
+const revealEls = document.querySelectorAll('.reveal');
+if (window.location.protocol === 'file:') {
+  revealEls.forEach(el => el.classList.add('visible'));
+} else {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  revealEls.forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>

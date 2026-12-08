@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>麻雀套房 — 松鹤之家</title>
+<meta name="description" content="麻雀套房：明亮的一层南向房间，推窗望见草坪与山毛榉篱。紧邻公共起居室和电梯，出行方便，视野">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles/main.css">
+<link rel="stylesheet" href="../styles/home.css">
+</head>
+<body>
+<div class="today-strip" role="banner">
+  <div class="today-strip__inner">
+    <div class="today-strip__track">
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+      <span class="today-strip__item"><strong>今日松鹤</strong><span class="today-strip__sep">·</span>下午茶 · 现在至 15:30 · 花厅</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>探视全天开放 · 下午茶 15:30 准时</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>今日晚餐 · 红烧鱼 · 时蔬豆腐汤</span>
+      <span class="today-strip__item"><span class="today-strip__sep">·</span>明日 10:00 · 理发师上门 · 美发室</span>
+    </div>
+  </div>
+  <div class="today-strip__a11y">
+    <button onclick="adjustFont(-1)">A</button>
+    <button onclick="adjustFont(1)">A+</button>
+  </div>
+</div>
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__brand">
+      <a href="../" class="nav__logo">松鹤之家</a>
+      <span class="nav__sub">苏州 · 吴中</span>
+    </div>
+    <nav class="nav__links">
+      <a href="../the-house.html">关于我们</a>
+      <a href="../care.html">照护服务</a>
+      <a href="../rooms.html" style="color:var(--ink);font-weight:500;">房间与费用</a>
+      <a href="../life-here.html">日常生活</a>
+      <a href="../families.html">家属专区</a>
+    </nav>
+    <div class="nav__right">
+      <a href="tel:051268888888" class="nav__phone">0512-6888-8888</a>
+      <a href="../visit.html" class="nav__cta">预约探访</a>
+    </div>
+    <button class="nav__toggle" onclick="toggleNav()" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav__mobile" id="nav-mobile">
+    <a href="../the-house.html">关于我们</a>
+    <a href="../care.html">照护服务</a>
+    <a href="../rooms.html">房间与费用</a>
+    <a href="../life-here.html">日常生活</a>
+    <a href="../families.html">家属专区</a>
+    <a href="../visit.html" class="nav__mobile-cta">预约探访 →</a>
+  </div>
+</header>
+
+<!-- 面包屑 -->
+<div style="max-width:1160px;margin:0 auto;padding:80px 24px 0;font-size:.82rem;color:var(--ink-muted);">
+  <a href="../rooms.html" style="color:var(--ink-muted);text-decoration:none;">房间与费用</a>
+  <span style="margin:0 8px;">›</span>
+  <span>麻雀套房</span>
+</div>
+
+<!-- Hero -->
+<section style="max-width:1160px;margin:0 auto;padding:40px 24px 0;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;">
+  <div>
+    <span style="display:inline-block;padding:4px 12px;border-radius:20px;font-size:.72rem;letter-spacing:.1em;font-weight:500;text-transform:uppercase;background:rgba(var(--gold-rgb),.12);color:var(--gold);margin-bottom:16px;">标准房</span>
+    <h1 class="reveal" style="font-family:var(--font-head);font-size:clamp(2.5rem,6vw,5rem);font-weight:300;line-height:1.08;margin-bottom:24px;">麻雀套房</h1>
+    <p class="reveal" style="font-size:1.1rem;line-height:1.72;color:var(--ink-muted);max-width:500px;">明亮的一层南向房间，推窗望见草坪与山毛榉篱。紧邻公共起居室和电梯，出行方便，视野开阔。</p>
+  </div>
+  <div class="reveal" style="background:var(--green-1);border-radius:var(--radius-l);padding:32px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px;">
+      <div>
+        <div style="font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green-3);margin-bottom:6px;">月费</div>
+        <div style="font-family:var(--font-head);font-size:2rem;font-weight:300;color:#fff;">¥26,400</div>
+      </div>
+      <div>
+        <div style="font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green-3);margin-bottom:6px;">面积</div>
+        <div style="font-family:var(--font-head);font-size:2rem;font-weight:300;color:#fff;">14 m²</div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;align-items:center;justify-content:space-between;">
+      <span style="font-size:.85rem;color:var(--green-3);">当前状态</span>
+      <span style="font-size:.85rem;font-weight:500;color:#888;">候补中</span>
+    </div>
+  </div>
+</section>
+
+<!-- 全宽图片 -->
+<div class="reveal" style="margin:48px auto;max-width:1160px;padding:0 24px;">
+  <img src="../images/hIZzfOY7girtKw6NVDvE9JBpa2A.webp" alt="麻雀套房" style="width:100%;height:480px;object-fit:cover;border-radius:var(--radius-l);" loading="lazy">
+</div>
+
+<!-- 房间详情 -->
+<section style="max-width:1160px;margin:0 auto;padding:0 24px 72px;display:grid;grid-template-columns:1fr 1fr;gap:64px;">
+  <div class="reveal">
+    <p class="sec-label">房间详情</p>
+    <h2 style="font-family:var(--font-head);font-size:1.8rem;font-weight:400;margin-bottom:24px;">房间设施</h2>
+    <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;">
+      <li>草坪景观</li><li>独立卫浴（淋浴）</li><li>紧邻电梯</li>
+    </ul>
+  </div>
+  <div class="reveal">
+    <p class="sec-label">采光与朝向</p>
+    <h2 style="font-family:var(--font-head);font-size:1.8rem;font-weight:400;margin-bottom:16px;">朝南，对草坪</h2>
+    <p style="line-height:1.72;color:var(--ink-muted);">每间套房均配备独立卫浴、呼叫铃系统及全天候护理响应。床品、毛巾、洗涤均由我们提供，欢迎带来心爱的家具与装饰。</p>
+    <div style="margin-top:28px;">
+      <a href="../visit.html" class="btn-primary">预约参观此房间</a>
+    </div>
+  </div>
+</section>
+
+<!-- 月费包含 -->
+<section style="background:var(--green-2);padding:72px 24px;">
+  <div style="max-width:1160px;margin:0 auto;">
+    <p class="sec-label reveal" style="color:var(--green-3);">费用透明</p>
+    <h2 class="reveal" style="font-family:var(--font-head);font-size:clamp(1.8rem,3vw,2.8rem);font-weight:300;color:#fff;margin:16px 0 40px;">月费 ¥26,400 已包含</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;">
+      <div class="reveal" style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;"><p style="color:#fff;font-size:.9rem;line-height:1.6;">三餐及全天小食、饮料</p></div><div class="reveal" style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;"><p style="color:#fff;font-size:.9rem;line-height:1.6;">全套洗涤护理服务</p></div><div class="reveal" style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;"><p style="color:#fff;font-size:.9rem;line-height:1.6;">所有日常活动与出行</p></div><div class="reveal" style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;"><p style="color:#fff;font-size:.9rem;line-height:1.6;">理发师及足疗师上门</p></div><div class="reveal" style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;"><p style="color:#fff;font-size:.9rem;line-height:1.6;">用药管理与医疗联络</p></div><div class="reveal" style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;"><p style="color:#fff;font-size:.9rem;line-height:1.6;">专属责任护理师</p></div><div class="reveal" style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;"><p style="color:#fff;font-size:.9rem;line-height:1.6;">水电暖气与网络</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 推荐其他房间 -->
+<section style="max-width:1160px;margin:0 auto;padding:72px 24px;">
+  <p class="sec-label reveal">其他选择</p>
+  <h2 class="reveal" style="font-family:var(--font-head);font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:300;margin-bottom:40px;">松鹤之家其他套房</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;">
+    <a href="the-garden-room.html" class="room-mini-card reveal">
+      <div class="room-mini-card__name">花园套房</div>
+      <div class="room-mini-card__desc">朝南花园景观，法式落地门通露台</div>
+      <div class="room-mini-card__meta">18 m² · ¥28,800/月</div>
+    </a><a href="rectory-front.html" class="room-mini-card reveal">
+      <div class="room-mini-card__name">正门套房</div>
+      <div class="room-mini-card__desc">朝东晨光，原建筑高挑格局</div>
+      <div class="room-mini-card__meta">15 m² · ¥25,600/月</div>
+    </a><a href="the-orchard-suite.html" class="room-mini-card reveal">
+      <div class="room-mini-card__name">果园套房</div>
+      <div class="room-mini-card__desc">全院最大套房，卧室+起居室</div>
+      <div class="room-mini-card__meta">26 m² · ¥33,000/月</div>
+    </a><a href="wren.html" class="room-mini-card reveal">
+      <div class="room-mini-card__name">鹪鹩套房</div>
+      <div class="room-mini-card__desc">安静庭院景，紧邻阅览室</div>
+      <div class="room-mini-card__meta">14 m² · ¥25,600/月</div>
+    </a><a href="orchard-3.html" class="room-mini-card reveal">
+      <div class="room-mini-card__name">果园三号</div>
+      <div class="room-mini-card__desc">认知症专区，直通围合花园</div>
+      <div class="room-mini-card__meta">16 m² · ¥29,000/月</div>
+    </a>
+  </div>
+  <div style="margin-top:32px;text-align:center;">
+    <a href="../rooms.html" class="btn-ghost">查看全部房间</a>
+  </div>
+</section>
+
+<section style="background:var(--green-2);padding:80px 24px;text-align:center;">
+  <div style="max-width:640px;margin:0 auto;">
+    <p class="sec-label reveal" style="color:var(--green-3);">下一步</p>
+    <h2 class="reveal" style="font-family:var(--font-head);font-size:clamp(2rem,4vw,3rem);font-weight:300;color:#fff;margin:16px 0 24px;">来见一见我们</h2>
+    <p class="reveal" style="color:var(--green-3);margin-bottom:40px;">无需填表，不设压力。带上家人，来喝杯茶，看看空闲的房间。</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="../visit.html" class="btn-primary reveal">预约探访</a>
+      <a href="tel:051268888888" class="btn-ghost btn-ghost--light reveal">📞 立即致电</a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand-block">
+      <div class="footer__logo">松鹤之家</div>
+      <p>苏州市吴中区太湖大道 188 号<br>邮编 215104</p>
+      <p style="margin-top:12px;">📞 0512-6888-8888<br>✉ hello@songhezj.cn</p>
+    </div>
+    <div class="footer__links-block">
+      <div class="footer__col">
+        <p class="footer__col-head">照护服务</p>
+        <a href="../care/residential-care.html">生活照护</a>
+        <a href="../care/dementia-care.html">记忆照护</a>
+        <a href="../care/respite-stays.html">喘息服务</a>
+        <a href="../care/end-of-life-care.html">临终关怀</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">了解更多</p>
+        <a href="../the-house.html">关于我们</a>
+        <a href="../rooms.html">房间与费用</a>
+        <a href="../life-here.html">日常生活</a>
+        <a href="../team.html">我们的团队</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-head">家属资源</p>
+        <a href="../families.html">家属专区</a>
+        <a href="../paying-for-care.html">费用指南</a>
+        <a href="../visit.html">预约探访</a>
+        <a href="../contact.html">联系我们</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="cur-year"></span> 松鹤之家养老服务有限公司</span>
+    <a href="../privacy.html">隐私政策</a>
+  </div>
+</footer>
+
+<style>
+.room-mini-card{display:block;padding:24px;border:1px solid var(--border);border-radius:var(--radius-m);text-decoration:none;transition:border-color .2s,transform .2s;}
+.room-mini-card:hover{border-color:var(--gold);transform:translateY(-3px);}
+.room-mini-card__name{font-family:var(--font-head);font-size:1.1rem;color:var(--ink);margin-bottom:6px;}
+.room-mini-card__desc{font-size:.82rem;color:var(--ink-muted);line-height:1.5;margin-bottom:10px;}
+.room-mini-card__meta{font-size:.78rem;color:var(--gold);}
+.nav__links a {color:var(--ink-muted);text-decoration:none;font-size:.88rem;transition:color .2s;}
+.nav__links a:hover {color:var(--ink);}
+</style>
+<script>
+document.getElementById('cur-year').textContent = new Date().getFullYear();
+let fontSize = 16;
+function adjustFont(d){fontSize=Math.min(22,Math.max(13,fontSize+d));document.documentElement.style.fontSize=fontSize+'px';}
+function toggleNav(){document.getElementById('nav-mobile').classList.toggle('open');}
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('nav--scrolled',window.scrollY>40);
+});
+document.querySelectorAll('.reveal').forEach(el=>{
+  new IntersectionObserver(([e])=>{if(e.isIntersecting){el.classList.add('visible');}},{threshold:.08}).observe(el);
+});
+</script>
+</body>
+</html>
